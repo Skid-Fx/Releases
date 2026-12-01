@@ -1,0 +1,26 @@
+# SkidFx
+
+## Official Software & Firmware Downloads
+
+Welcome to the official SkidFx download centre.
+
+### Products
+
+| Product | Description | Downloads |
+|---|---|---|
+| SkidFx Studio | Vehicle lighting design and configuration | [Studio](Studio/) |
+| SkidFx RevLink | Vehicle ECU telemetry interface | [RevLink](RevLink/) |
+| LedFx AutoConnect | Audio-reactive and vehicle-responsive lighting | [LedFx AutoConnect](LedFx_AutoConnect/) |
+
+## Releases
+
+Official software and firmware downloads are available
+through the [Releases](../../releases) section.
+
+Each product maintains independent version numbers.
+
+Only install firmware intended for your controller.
+
+---
+
+Instagram: [@skid_fx_](https://www.instagram.com/Skid_Fx_/)
