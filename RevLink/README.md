@@ -4,7 +4,11 @@ Vehicle ECU telemetry interface.
 
 ## Controller Firmware
 
-Firmware downloads will be listed here when available.
+| Hardware | Version | Download |
+|---|---|---|
+| RevLink R2 | 0.3.15 | [Download firmware](https://github.com/Skid-Fx/Releases/releases/download/RevLink_R2_v0.3.15/SkidFx_RevLink_R2_v0.3.15.skidfxfw) |
+
+[Release notes](https://github.com/Skid-Fx/Releases/releases/tag/RevLink_R2_v0.3.15)
 
 ## Firmware Updater
 
