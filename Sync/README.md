@@ -1,6 +1,6 @@
 # SkidFx Sync
 
-Keeps the light controllers in one vehicle in step, and passes on your SkidFx Controller's button presses.
+Keeps light controllers in Sync, and passes on your SkidFx Controller's button presses.
 
 ## Firmware
 
