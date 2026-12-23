@@ -6,9 +6,9 @@ Digital dash for Holley ECUs.
 
 | Hardware | Version | Download |
 |---|---|---|
-| SkidFx Digital Dash (4.3B) | 0.0.16 | [Update](https://github.com/Skid-Fx/Releases/releases/download/Digital_Dash_43B_v0.0.16/SkidFx-Digital-Dash-0.0.16-43B.bin) · [Recovery](https://github.com/Skid-Fx/Releases/releases/download/Digital_Dash_43B_v0.0.16/SkidFx-Digital-Dash-0.0.16-43B.merged.bin) · [Checksums](https://github.com/Skid-Fx/Releases/releases/download/Digital_Dash_43B_v0.0.16/SHA256SUMS.txt) |
+| SkidFx Digital Dash (4.3B) | 0.0.18 | [Update](https://github.com/Skid-Fx/Releases/releases/download/Digital_Dash_43B_v0.0.18/SkidFx-Digital-Dash-0.0.18-43B.bin) · [Recovery](https://github.com/Skid-Fx/Releases/releases/download/Digital_Dash_43B_v0.0.18/SkidFx-Digital-Dash-0.0.18-43B.merged.bin) · [Checksums](https://github.com/Skid-Fx/Releases/releases/download/Digital_Dash_43B_v0.0.18/SHA256SUMS.txt) |
 
-[Release notes](https://github.com/Skid-Fx/Releases/releases/tag/Digital_Dash_43B_v0.0.16)
+[Release notes](https://github.com/Skid-Fx/Releases/releases/tag/Digital_Dash_43B_v0.0.18)
 
 - **Update** keeps your settings.
 - **Recovery** is for a blank or unresponsive dash. It erases all settings.
