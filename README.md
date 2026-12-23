@@ -11,6 +11,7 @@ Welcome to the official SkidFx download centre.
 | SkidFx Studio | Vehicle lighting design and configuration | [Studio](Studio/) |
 | SkidFx RevLink | Vehicle ECU telemetry interface | [RevLink](RevLink/) |
 | SkidFx Sync | Keeps light controllers in Sync | [Sync](Sync/) |
+| SkidFx Digital Dash | Digital dash for Holley ECUs | [Digital Dash](Digital_Dash/) |
 | LedFx AutoConnect | Audio-reactive and vehicle-responsive lighting | [LedFx AutoConnect](LedFx_AutoConnect/) |
 
 ## Releases
