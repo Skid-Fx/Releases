@@ -9,6 +9,7 @@ Welcome to the official SkidFx download centre.
 | Product | Description | Downloads |
 |---|---|---|
 | SkidFx Studio | Vehicle lighting design and configuration | [Studio](Studio/) |
+| SkidFx Remote App | Controls SkidFx controllers from an Android phone | [Remote App](Remote_App/) |
 | SkidFx RevLink | Vehicle ECU telemetry interface | [RevLink](RevLink/) |
 | SkidFx Sync | Keeps light controllers in Sync | [Sync](Sync/) |
 | SkidFx Digital Dash | Digital dash for Holley ECUs | [Digital Dash](Digital_Dash/) |
